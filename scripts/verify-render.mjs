@@ -208,16 +208,14 @@ async function verifyRemovedCv() {
     fetch(url, { method: 'HEAD', redirect: 'manual' })
   ]);
   const body = await getResponse.text();
-  const expectedRobotsTag = 'noindex, noarchive';
   const location = getResponse.headers.get('location');
 
+  // Static hosting (GitHub Pages) cannot send 410; the file must simply not be served.
+  const notServed = (status) => status === 404 || status === 410;
   const pass =
-    getResponse.status === 410 &&
-    headResponse.status === 410 &&
-    getResponse.headers.get('x-robots-tag') === expectedRobotsTag &&
-    headResponse.headers.get('x-robots-tag') === expectedRobotsTag &&
-    location === null &&
-    body.includes('This document has been permanently removed.');
+    notServed(getResponse.status) &&
+    notServed(headResponse.status) &&
+    location === null;
 
   return {
     route: REMOVED_CV_PATH,

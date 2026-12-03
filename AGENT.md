@@ -69,10 +69,10 @@ Deploy workflow file:
 - `.github/workflows/deploy.yaml`
 
 Current deployment behavior:
-1. Trigger: push to `main`.
-2. CI build runs in GitHub Actions.
-3. Artifact is deployed to Namecheap hosting over SSH.
-4. Passenger app reload is triggered on the server.
+1. Trigger: push to `main` (or manual run).
+2. CI runs `npm run build`, which produces a static export in `out/` (`output: 'export'`).
+3. `out/` is published to GitHub Pages at https://ashfakshibli.github.io.
+4. No server runtime: no API routes, route handlers, or custom response headers (CSP is a `<meta>` tag in `src/app/layout.tsx`).
 
 Useful deployment verification commands:
 - `gh run list --workflow deploy.yaml --limit 5`

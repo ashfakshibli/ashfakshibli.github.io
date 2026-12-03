@@ -99,10 +99,10 @@ npm run verify:render
 ```
 
 ## Deployment
-Deployment is handled by GitHub Actions using `.github/workflows/deploy.yaml`.
+Deployment is handled by GitHub Actions using `.github/workflows/deploy.yaml`, which builds a static export (`out/`) and publishes it to GitHub Pages: https://ashfakshibli.github.io
 
 Current trigger:
-- Push to `main`
+- Push to `main` (or run the workflow manually)
 
 ## Updating Content
 Main files to update content quickly:
