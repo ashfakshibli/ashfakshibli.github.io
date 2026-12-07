@@ -31,7 +31,7 @@ const educationInfo: EducationItem[] = [
     school: 'Kennesaw State University',
     degree: 'Ph.D. in Computer Science',
     year: 'Fall 2026 – Present',
-    focus: 'Research in cybersecurity and software engineering.'
+    focus: 'Research in AI, cybersecurity, and software engineering.'
   },
   {
     logo: '/images/logos/tntech.png',
