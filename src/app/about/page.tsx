@@ -27,10 +27,11 @@ interface ExperienceItem {
 
 const educationInfo: EducationItem[] = [
   {
+    logo: '/images/logos/ksu.png',
     school: 'Kennesaw State University',
     degree: 'Ph.D. in Computer Science',
     year: 'Fall 2026 – Present',
-    focus: ''
+    focus: 'Research in cybersecurity and software engineering.'
   },
   {
     logo: '/images/logos/tntech.png',
@@ -59,6 +60,7 @@ const educationInfo: EducationItem[] = [
 
 const experienceInfo: ExperienceItem[] = [
   {
+    logo: '/images/logos/ksu.png',
     organization: 'Kennesaw State University',
     role: 'Graduate Research Assistant',
     year: 'Fall 2026 – Present',
