@@ -22,7 +22,7 @@ The site is built with Next.js App Router, TypeScript, Tailwind CSS, and Framer 
 The latest design is a single-page portfolio experience with smooth anchor navigation from the header.
 
 ## Live Site
-Production URL: `https://ashfakshibli.com/`
+Production URL: `https://ashfakshibli.github.io/`
 
 ## One-Page Navigation Anchors
 Header navigation and footer quick links point to in-page anchors:

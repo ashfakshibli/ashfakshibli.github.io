@@ -2,7 +2,7 @@
 
 ## Repository Purpose
 This repository hosts Ashfak Md Shibli's personal portfolio website.
-Production URL: `https://ashfakshibli.com/`
+Production URL: `https://ashfakshibli.github.io/`
 
 The site is currently designed as a single-page experience with anchor navigation, while standalone route pages also exist for section-level rendering.
 
